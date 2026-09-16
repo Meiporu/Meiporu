@@ -119,7 +119,7 @@
 
 
 
-<img width="373" height="353" alt="dancing-86"  />
+
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0bb9b5c1-c0fd-4dc0-ae32-f6e1a4f9cf89" alt="Buy a wifi" />
