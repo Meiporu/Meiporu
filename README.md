@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/2ae4c091-0032-49bc-a210-c96426acc2a3" width="500" alt="Mio-calipsis i suposse" />
-</p>
+
 
 <h1 align="center">Hello world! I'm <a href="https://github.com/Meiporu">Meiporu</a></h1>
 
